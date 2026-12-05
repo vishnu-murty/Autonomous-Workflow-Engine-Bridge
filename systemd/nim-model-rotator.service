@@ -1,0 +1,7 @@
+[Unit]
+Description=NVIDIA NIM Healthy Model Round-Robin Rotator for Multica
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/nim-model-rotator.sh

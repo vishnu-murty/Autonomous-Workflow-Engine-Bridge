@@ -1,0 +1,10 @@
+[Unit]
+Description=Run NVIDIA NIM Model Rotator every 5 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=5min
+Unit=nim-model-rotator.service
+
+[Install]
+WantedBy=timers.target
