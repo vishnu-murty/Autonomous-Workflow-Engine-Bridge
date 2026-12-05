@@ -1,0 +1,8 @@
+[Unit]
+Description=Sync GitHub repos and open issues to Multica
+After=network-online.target
+
+[Service]
+Environment="HOME=/root"
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/bin/multica-github-sync.py

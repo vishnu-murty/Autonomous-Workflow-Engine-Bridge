@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Multica GitHub Sync every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1min
+Unit=multica-github-sync.service
+
+[Install]
+WantedBy=timers.target

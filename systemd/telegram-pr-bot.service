@@ -1,0 +1,13 @@
+[Unit]
+Description=HomeOpsBot Telegram PR Approval & Multica Status Bot
+After=network-online.target
+
+[Service]
+Environment="HOME=/root"
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/telegram-pr-bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
